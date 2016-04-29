@@ -1,6 +1,7 @@
 #Sandwastes: A Text Adventure
 You start in the middle of a vast desert (hence the name). You see mountains in the North, a river to the East, a shack to the South, and a cactus to the West.
 
+***
 
 ####Prompt:
 You are in the desert.
@@ -11,6 +12,7 @@ You see a cactus to the West.
 Make it to the mountains.
 Go.
 
+***
 
 ####NORTH (mountains)
 The mountains are miles away: you'll never make it there on foot. To the West you see something sticking out of the ground.
@@ -23,6 +25,7 @@ A cactus. Rumor has it, there's water inside these. To survive in the desert, yo
 
 __[with shovel]__  A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
 
+***
 
 ####SOUTH (shack)
 The abandoned shack is sagging under its own weight; the dirt and sand over the windows make in hard to see inside. Could be dangerous. There is a door, barely hanging in the frame.
@@ -37,12 +40,14 @@ Walking inside, you fan away a dense cloud of dust. As the dust clears, you see:
 - A a shovel.
 - A boat oar.
 
+***
 
 ####WEST (cactus)
 A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, but the cactus is too pointy to get the water by hand...
 
 __[with shovel]__ A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
 
+***
 
 ####EAST (river)
 You notice the lake flows from North to South. If you only had some kind of vehical, you might make it to the mountains...
