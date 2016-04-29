@@ -1,10 +1,16 @@
 ##Objects
-- Mountains
+- Mountains\
+- Horizon
 - Cactus
 - Shack
 - Door
 - Window
 - Roof
+- Room
+- Oar
+- Shovel
+- Tiny cactus
+- Flower pot
 - Sky
 - Space
 - Clouds
