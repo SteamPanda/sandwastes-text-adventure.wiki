@@ -4,12 +4,12 @@ You start in the middle of a vast desert (hence the name). You see mountains in 
 ***
 
 ####Prompt:
-You are in the desert.
-You see mountains in the North.
-You see a river to the East.
-You see a shack to the South.
-You see a cactus to the West.
-Make it to the mountains.
+You are in the desert.  
+You see mountains in the North.  
+You see a river to the East.  
+You see a shack to the South.  
+You see a cactus to the West.  
+Make it to the mountains.  
 Go.
 
 ***
