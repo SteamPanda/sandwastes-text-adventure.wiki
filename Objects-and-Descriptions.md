@@ -1,1 +1,13 @@
-Mountains
+##Objects
+- Mountains
+- Cactus
+- Shack
+- Door
+- Window
+- Roof
+- Sky
+- Space
+- Clouds
+- Ground
+- River/water
+- 
