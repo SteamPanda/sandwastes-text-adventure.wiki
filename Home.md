@@ -21,15 +21,15 @@ You notice that the object is in fact a small boat, dirty yet intact. It seems l
 #####North (another cactus)
 A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, but the cactus is to pointy to get the water by hand...
 
-[with shovel] A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
+__[with shovel]__  A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
 
 
 ####SOUTH (shack)
 The abandoned shack is sagging under its own weight; the dirt and sand over the windows make in hard to see inside. Could be dangerous. There is a door, barely hanging in the frame.
 
-<use door/open door> The door is open.
+__<use door/open door>__ The door is open.
 
-<north/go inside door/go inside shack>
+__<north/go inside door/go inside shack>__
 
 #####The Shack
 Walking inside, you fan away a dense cloud of dust. As the dust clears, you see:
@@ -41,19 +41,19 @@ Walking inside, you fan away a dense cloud of dust. As the dust clears, you see:
 ####WEST (cactus)
 A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, but the cactus is too pointy to get the water by hand...
 
-[with shovel] A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
+__[with shovel]__ A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water.
 
 
 ####EAST (river)
 You notice the lake flows from North to South. If you only had some kind of vehical, you might make it to the mountains...
 
-[with boat] You notice the lake flows from North to South. You have a boat, but without something to push you along the current you'll never make it to the mountains.
+__[with boat]__ You notice the lake flows from North to South. You have a boat, but without something to push you along the current you'll never make it to the mountains.
 
-[with oar] You notice the lake flows form North to South. You have an oar. Great.
+__[with oar]__ You notice the lake flows form North to South. You have an oar. Great.
 
-[with boat and oar] You notice the lake flows from North to South. You have a boat and an oar. Now you can use your boat.
+__[with boat and oar]__ You notice the lake flows from North to South. You have a boat and an oar. Now you can use your boat.
 
-<use boat> Your boat is in the water, the oar is in your hand; to the North!
+__<use boat>__ Your boat is in the water, the oar is in your hand; to the North!
 (continue typing "north", "use oar" or "use boat" 10 times; after 5 times, display "almost there...")
 
 You made it to the mountains. You win!
