@@ -39,7 +39,7 @@ __<use door/open door>__ The door is open.
 __<north/go inside door/go inside shack>__
 
 #####The Shack
-Walking inside, you fan away a dense cloud of dust. As the dust clears, you see:
+Walking inside, you fan away a dense cloud of dust. As the air clears, you see:
 - A small cactus in a flower pot.
 - A a shovel.
 - A boat oar.
