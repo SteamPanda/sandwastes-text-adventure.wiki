@@ -15,8 +15,7 @@
     - Tiny cactus/cactus
     - Flower pot
 - Sky
-- Space
-- Clouds
+  - Clouds
 - Ground
 - River/water
 - Boat
