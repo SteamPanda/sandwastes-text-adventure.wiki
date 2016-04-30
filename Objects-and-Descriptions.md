@@ -1,11 +1,13 @@
 ##Objects
-- Mountains\
+- Mountains
 - Horizon
 - Cactus
 - Shack
 - Door
 - Window
 - Roof
+- Wall
+- Floor/gound
 - Room
 - Oar
 - Shovel
