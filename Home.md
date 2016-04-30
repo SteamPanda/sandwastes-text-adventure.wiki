@@ -7,6 +7,7 @@ You made it to the mountains. __*You Win!*__
 ###Contents
 - [Beat the Game](https://github.com/SteamPanda/sandwastes-text-adventure/wiki/Beat-the-Game)
 - [Objects and Descriptions](https://github.com/SteamPanda/sandwastes-text-adventure/wiki/Objects-and-Descriptions)
+- [Map](https://github.com/SteamPanda/sandwastes-text-adventure/wiki/Map)
 
 ***
 
