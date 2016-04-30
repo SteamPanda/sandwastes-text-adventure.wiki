@@ -32,7 +32,7 @@ __[with shovel]__  A cactus. Rumor has it, there's water inside these. To surviv
 ***
 
 ####SOUTH (shack)
-The abandoned shack is sagging under its own weight; the dirt and sand over the windows make in hard to see inside. Could be dangerous. You see a door, barely hanging in its frame.
+The abandoned shack is sagging under its own weight; the dirt and sand over the windows make it hard to see inside. Could be dangerous. You see a door, barely hanging in its frame.
 
 __<use door/open door>__ The door is open.
 
