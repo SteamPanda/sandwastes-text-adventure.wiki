@@ -12,10 +12,10 @@ You made it to the mountains. __*You Win!*__
 
 ***
 
-You are in the desert.  
-You see mountains in the North.  
-You see a river to the East.  
-You see a shack to the South.  
-You see a cactus to the West.  
-Make it to the mountains.  
-Go.
+>You are in the desert.  
+>You see mountains in the North.  
+>You see a river to the East.  
+>You see a shack to the South.  
+>You see a cactus to the West.  
+>Make it to the mountains.  
+>Go.
