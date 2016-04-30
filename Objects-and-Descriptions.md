@@ -31,7 +31,7 @@ Beautiful snow-capped mountains in the distance. The peaks shimmer and the summi
 On the horizon you see a beautiful mountain range. The sun casts a unearthly glow upon the mountains.
 
 ####Cactus
-A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, [but the cactus is to pointy to get the water by hand...]
+A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, [but the cactus is too pointy to get the water by hand...]
 
 ####Shack
 The abandoned shack is sagging under its own weight; the dirt and sand over the windows make in hard to see inside. Could be dangerous. You see a door, barely hanging in its frame.
