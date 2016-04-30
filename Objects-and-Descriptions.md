@@ -36,13 +36,13 @@ A cactus. Rumor has it, there's water inside these. To survive in the desert, yo
 ####Shack
 The abandoned shack is sagging under its own weight; the dirt and sand over the windows make in hard to see inside. Could be dangerous. You see a door, barely hanging in its frame.
 
--#####Door
+- #####Door
 The old wooden door just barely hangs in the doorframe, swinging forlornly from a small gust of wind. The planks used in its creation are now warped and rotten. [You catch a glimpse of what's inside...]
 
--#####Window
+- #####Window
 The old window is covered with too much sand and dirt to see inside.
 
--#####Wall
+- #####Wall
 The walls are cracked and bent. Years of age and neglect show upon its surface.
 
--#####Floor/ground
+- #####Floor/ground
