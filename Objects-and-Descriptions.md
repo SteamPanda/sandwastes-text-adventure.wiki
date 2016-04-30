@@ -24,3 +24,4 @@
 
 ##Descriptions
 ####Mountains
+Beautiful snow-capped mountains in the distance. The peaks shimmer and the summits glisten. If you don't make it to the mountains, you'll die alone in the desert.
