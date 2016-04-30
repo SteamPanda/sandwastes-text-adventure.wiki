@@ -25,3 +25,8 @@
 ##Descriptions
 ####Mountains
 Beautiful snow-capped mountains in the distance. The peaks shimmer and the summits glisten. If you don't make it to the mountains, you'll die alone in the desert.
+####Horizon
+On the horizon you see a beautiful mountain range. The sun casts a unearthly glow upon the mountains.
+####Cactus
+A cactus. Rumor has it, there's water inside these. To survive in the desert, you need water, [but the cactus is to pointy to get the water by hand...]
+####Shack
